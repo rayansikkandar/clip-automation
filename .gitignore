@@ -1,0 +1,29 @@
+# Output directories
+output/
+downloads/
+clips/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# URL list (user-specific)
+youtube_urls.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+temp_*.mp4
+*.tmp
